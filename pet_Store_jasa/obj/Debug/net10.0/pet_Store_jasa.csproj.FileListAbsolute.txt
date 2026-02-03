@@ -1,0 +1,14 @@
+C:\CodigoUTM\pe\pet_Store_jasa\bin\Debug\net10.0\pet_Store_jasa.exe
+C:\CodigoUTM\pe\pet_Store_jasa\bin\Debug\net10.0\pet_Store_jasa.deps.json
+C:\CodigoUTM\pe\pet_Store_jasa\bin\Debug\net10.0\pet_Store_jasa.runtimeconfig.json
+C:\CodigoUTM\pe\pet_Store_jasa\bin\Debug\net10.0\pet_Store_jasa.dll
+C:\CodigoUTM\pe\pet_Store_jasa\bin\Debug\net10.0\pet_Store_jasa.pdb
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.GeneratedMSBuildEditorConfig.editorconfig
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.AssemblyInfoInputs.cache
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.AssemblyInfo.cs
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.csproj.CoreCompileInputs.cache
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.dll
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\refint\pet_Store_jasa.dll
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.pdb
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\pet_Store_jasa.genruntimeconfig.cache
+C:\CodigoUTM\pe\pet_Store_jasa\obj\Debug\net10.0\ref\pet_Store_jasa.dll
